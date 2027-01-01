@@ -1,0 +1,49 @@
+name: Bug report
+description: Report unexpected behaviour or technical issues.
+title: "[Bug] "
+labels: ["bug"]
+
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Affected component
+      options:
+        - HitboxVisualizer
+        - CollisionHistory
+        - LiveTracker
+        - Interactive demo
+        - Test suite
+        - Documentation
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Explain how to reproduce the issue.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+
+  - type: textarea
+    id: observed
+    attributes:
+      label: Actual behaviour
+      description: Include relevant error messages.
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Testing environment
+      description: Include Studio version and operating system.
