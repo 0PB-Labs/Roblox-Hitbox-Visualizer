@@ -1,3 +1,4 @@
+![0PB Labs – Roblox Hitbox Visualizer](./hitbox-banner.jpg)
 # Roblox Hitbox Visualizer
 
 ![Language](https://img.shields.io/badge/Language-Luau-00A2FF)
