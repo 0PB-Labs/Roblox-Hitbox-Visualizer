@@ -1,0 +1,38 @@
+name: Feature request
+description: Suggest new functionality or improvements.
+title: "[Feature] "
+labels: ["enhancement"]
+
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem description
+      description: What development challenge are you facing?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Explain how the feature should work.
+    validations:
+      required: true
+
+  - type: textarea
+    id: example
+    attributes:
+      label: Example use cases
+      description: Describe practical applications.
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternative solutions
+
+  - type: textarea
+    id: testing
+    attributes:
+      label: Suggested testing approach
+      description: Explain how the feature could be tested.
